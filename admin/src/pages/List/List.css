@@ -1,0 +1,95 @@
+.list {
+    width: 70%;
+    margin: 50px auto;
+    color: var(--text);
+}
+
+.list p {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.list-table {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.list-table-format {
+    display: grid;
+    grid-template-columns: 0.5fr 1fr 1fr 0.5fr 0.5fr;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--border);
+    background: var(--card-bg);
+    transition: background 0.3s ease;
+}
+
+.list-table-format:last-child {
+    border-bottom: none;
+}
+
+.list-table-format.title {
+    background: var(--primary);
+    color: var(--primary-contrast);
+    font-weight: 600;
+    border-bottom: 2px solid var(--border);
+}
+
+.list-table-format:not(.title):hover {
+    background: rgba(255, 152, 0, 0.05);
+}
+
+.list-table-format img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.list-table-format p {
+    margin: 0;
+    font-size: 15px;
+    color: var(--text);
+}
+
+.list-table-format button {
+    background: #ff4444;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.list-table-format button:hover {
+    background: #cc0000;
+    transform: scale(1.05);
+}
+
+.cursor {
+    cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .list {
+        width: 90%;
+        margin: 30px auto;
+    }
+
+    .list-table-format {
+        grid-template-columns: 0.5fr 1fr 0.8fr 0.5fr 0.5fr;
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .list-table-format img {
+        width: 40px;
+        height: 40px;
+    }
+}

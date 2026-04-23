@@ -1,0 +1,112 @@
+.food-item {
+    border: 1px solid #eee;
+    border-radius: 15px;
+    padding: 0; /* remove padding so image touches top/sides */
+    margin: auto;
+    box-shadow: 0px 0px 10px #00000015;
+    width: 100%;
+    transition: 0.3s;
+    animation: fadeIn 1s;
+    overflow: hidden; /* ensure rounded corners clip the image */
+}
+
+.food-item-img-container {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    position: relative;
+    /* use the same top radius as the card so the image is flush with edges */
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.food-item-add-icon {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.food-item-add-icon:hover {
+    transform: scale(1.1);
+}
+
+.food-item-quantity-control {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    background: white;
+    padding: 8px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.food-item-quantity-control img {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.food-item-quantity-control img:hover {
+    transform: scale(1.1);
+}
+
+.food-item-quantity-control p {
+    font-weight: 600;
+    min-width: 20px;
+    text-align: center;
+}
+
+.food-item-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.food-item-details {
+    padding: 12px 16px; /* add horizontal padding for content since card has no padding */
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* vertical space between name+rating, description and price */
+}
+
+.food-item-rating {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* place name on left and rating on right */
+    gap: 24px; /* larger gap between items */
+    width: 100%;
+}
+
+.food-item-rating p {
+    margin: 0; /* reset default paragraph margin */
+    font-weight: 600;
+    /* allow the name to take available space before the rating */
+    flex: 1 1 auto;
+}
+
+.food-item-rating img {
+    height: 20px;
+    width: auto;
+    display: block;
+}
+
+.food-item-description {
+    color: #666;
+    font-size: 0.95em;
+    margin: 0; /* handled by gap on container */
+}
+
+.food-item-price {
+    font-weight: bold;
+    color: #2c3e50;
+    font-size: 1.2em;
+}

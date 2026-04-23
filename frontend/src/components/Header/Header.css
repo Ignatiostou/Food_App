@@ -1,0 +1,111 @@
+.header{
+    width: 100%;
+    min-height: 320px;
+    height: 35vw;
+    max-height: 520px;
+    margin: 30px auto 0 auto;
+    /* Subtle neutral overlay so the photo is visible without a colored tint */
+    background: linear-gradient(180deg, rgba(0,0,0,0.36) 0%, rgba(0,0,0,0.18) 100%), url('/header_img.png') no-repeat center center;
+    background-size: cover;
+    border-radius: 24px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 32px rgba(73,87,126,0.10);
+    display: flex;
+    align-items: flex-end;
+}
+
+.header-contents{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2vw;
+    max-width: 48%;
+    min-width: 260px;
+    bottom: 10%;
+    left: 6vw;
+    animation: fadeIn 2s ease-in-out;
+    z-index: 2;
+}
+
+.header-contents h2{
+    font-size: max(4vw, 28px);
+    color: #fff;
+    font-weight: 700;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    margin-bottom: 8px;
+}
+
+.header-contents p{
+    font-size: max(1.3vw, 14px);
+    color: #f3e9f5;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.12);
+}
+
+.header-contents button{
+    padding: 12px 32px;
+    background-color: #9c0774;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 18px;
+    box-shadow: 0 2px 12px rgba(156,7,116,0.10);
+    transition: background 0.3s, color 0.3s, box-shadow 0.3s;
+    margin-top: 8px;
+}
+.header-contents button:hover {
+    background: #fff;
+    color: #9c0774;
+    box-shadow: 0 4px 24px rgba(156,7,116,0.18);
+}
+
+@media (max-width: 900px) {
+    .header {
+        min-height: 220px;
+        height: 44vw;
+        max-height: 340px;
+        border-radius: 16px;
+    }
+    .header-contents {
+        max-width: 70%;
+        left: 4vw;
+        gap: 2vw;
+    }
+    .header-contents h2 {
+        font-size: max(3vw, 20px);
+    }
+    .header-contents p {
+        font-size: max(1vw, 12px);
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        min-height: 120px;
+        height: 48vw;
+        max-height: 200px;
+        border-radius: 10px;
+        margin: 16px auto 0 auto;
+    }
+    .header-contents {
+        max-width: 98%;
+        left: 2vw;
+        bottom: 6%;
+        gap: 10px;
+    }
+    .header-contents h2 {
+        font-size: 18px;
+    }
+    .header-contents p {
+        font-size: 12px;
+    }
+    .header-contents button {
+        padding: 8px 18px;
+        font-size: 14px;
+    }
+}

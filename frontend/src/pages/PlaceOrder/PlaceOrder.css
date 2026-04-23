@@ -1,0 +1,130 @@
+/* Redesigned PlaceOrder Page Styles */
+
+.place-order {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e0e0e0;
+}
+
+.place-order-left {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.place-order-left .title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 16px;
+}
+
+.place-order-left input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #555555;
+    box-sizing: border-box;
+}
+
+.place-order-left .multi-fields {
+    display: flex;
+    gap: 12px;
+}
+
+.place-order-left .multi-fields input {
+    flex: 1;
+}
+
+.place-order-btn {
+    width: 100%;
+    padding: 16px;
+    background-color: #ff9800;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.place-order-btn:hover {
+    background-color: #e65100;
+}
+
+.place-order-right {
+    flex: 1;
+    background: #f9f9f9;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e0e0e0;
+}
+
+.place-order-right .cart-summary {
+    margin-bottom: 24px;
+}
+
+.place-order-right .cart-summary h2 {
+    font-size: 24px;
+    color: #ffffff; /* White heading text */
+    font-weight: bold;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.place-order-right .cart-summary-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 0;
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.place-order-right .cart-summary-details:last-of-type {
+    border-bottom: 2px solid #ff9800;
+    padding-bottom: 16px;
+    font-weight: bold;
+}
+
+.place-order-right .cart-summary-details p {
+    font-size: 16px;
+    color: #ffffff; /* White text for details */
+    margin: 0;
+}
+
+.place-order-right .cart-summary-details p:last-child {
+    font-weight: bold;
+    color: #ff9800;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 16px;
+    background-color: #ff9800;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.checkout-btn:hover {
+    background-color: #e65100;
+}
